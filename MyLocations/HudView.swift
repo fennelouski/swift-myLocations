@@ -38,10 +38,10 @@ class HudView: UIView {
       image.draw(at: imagePoint)
     }
     
-    let attribs = [NSFontAttributeName: UIFont.systemFont(ofSize: 16),
-                   NSForegroundColorAttributeName: UIColor.white ]
+    let attribs: [NSAttributedString.Key: Any] = [.font: UIFont.systemFont(ofSize: 16),
+                   .foregroundColor: UIColor.white ]
     
-    let textSize = text.size(attributes: attribs)
+    let textSize = text.size(withAttributes: attribs)
     
     let textPoint = CGPoint(
       x: center.x - round(textSize.width / 2),

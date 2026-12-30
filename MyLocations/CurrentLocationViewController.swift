@@ -305,7 +305,7 @@ class CurrentLocationViewController: UIViewController,
     }
   }
 
-  func didTimeOut() {
+  @objc func didTimeOut() {
     print("*** Time Out")
     
     if location == nil {

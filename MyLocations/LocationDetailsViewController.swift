@@ -234,7 +234,7 @@ class LocationDetailsViewController: UITableViewController {
   }
   
   
-  func hideKeyboard(_ gestureRecognizer: UIGestureRecognizer) {
+  @objc func hideKeyboard(_ gestureRecognizer: UIGestureRecognizer) {
     let point = gestureRecognizer.location(in: tableView)
     let indexPath = tableView.indexPathForRow(at: point)
     

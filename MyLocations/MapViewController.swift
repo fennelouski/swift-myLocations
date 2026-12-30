@@ -113,7 +113,7 @@ class MapViewController: UIViewController {
     return mapView.regionThatFits(region)
   }
 
-  func showLocationDetails(_ sender: UIButton) {
+  @objc func showLocationDetails(_ sender: UIButton) {
     performSegue(withIdentifier: "EditLocation", sender: sender)
   }
 
